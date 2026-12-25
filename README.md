@@ -21,11 +21,11 @@ My current focus is **Laravel, PHP, relational databases and software architectu
 
 | Area | Technologies |
 | :--- | :--- |
-| Frontend | ![Frontend](https://skillicons.dev/icons?i=html,css,js,react,tailwind&theme=dark) |
-| Backend | ![Backend](https://skillicons.dev/icons?i=php,laravel&theme=dark) |
-| Database | ![Database](https://skillicons.dev/icons?i=mysql&theme=dark) |
-| Tools | ![Tools](https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark) |
-| Currently learning | ![Java](https://skillicons.dev/icons?i=java&theme=dark) |
+| Frontend | <img src="https://img.shields.io/badge/HTML5-292929?style=for-the-badge&logo=html5&logoColor=E07838" alt="html5"/> <img src="https://img.shields.io/badge/CSS-292929?style=for-the-badge&logo=css&logoColor=E07838" alt="css"/> <img src="https://img.shields.io/badge/javascript-292929?style=for-the-badge&logo=javascript&logoColor=E07838" alt="javascript"/> <img src="https://img.shields.io/badge/react-292929?style=for-the-badge&logo=react&logoColor=E07838" alt="react"/> <img src="https://img.shields.io/badge/tailwindcss-292929?style=for-the-badge&logo=tailwindcss&logoColor=E07838" alt="tailwindcss"/> |
+| Backend | <img src="https://img.shields.io/badge/php-292929?style=for-the-badge&logo=php&logoColor=E07838" alt="php"/> <img src="https://img.shields.io/badge/laravel-292929?style=for-the-badge&logo=laravel&logoColor=E07838" alt="laravel"/> |
+| Database | <img src="https://img.shields.io/badge/mysql-292929?style=for-the-badge&logo=mysql&logoColor=E07838" alt="mysql"/> |
+| Tools | <img src="https://img.shields.io/badge/git-292929?style=for-the-badge&logo=git&logoColor=E07838" alt="git"/> <img src="https://img.shields.io/badge/github-292929?style=for-the-badge&logo=github&logoColor=E07838" alt="github"/> <img src="https://img.shields.io/badge/VS%20Code-292929?style=for-the-badge&logo=visualstudiocode&logoColor=E07838" alt="visualstudiocode"/> <img src="https://img.shields.io/badge/figma-292929?style=for-the-badge&logo=figma&logoColor=E07838" alt="figma"/> |
+| Currently learning | <img src="https://img.shields.io/badge/Java-292929?style=for-the-badge&logo=openjdk&logoColor=E07838" alt="openjdk"/> |
 
 ## 03 / Selected projects
 
