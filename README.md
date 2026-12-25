@@ -1,4 +1,4 @@
-<h1 align="center">Ibrahim Medkour</h1>
+<p align="center"><img src="./assets/profile-hero.svg" width="100%" alt="Ibrahim Medkour — Developer portfolio"/></p>
 <p align="center"><b>Full-stack Developer in Training · Solicode · Morocco</b></p>
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;color=39D353&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Design.+Develop.+Test.+Improve." alt="Design, develop, test, improve"/></p>
 <p align="center"><a href="https://www.linkedin.com/in/ibrahim-medkour-8675a0343/"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&amp;logo=linkedin&amp;logoColor=39D353" alt="LinkedIn"/></a> <a href="https://github.com/ibrahim-Medkour?tab=repositories"><img src="https://img.shields.io/badge/Projects-161b22?style=for-the-badge&amp;logo=github&amp;logoColor=39D353" alt="Projects"/></a></p>
