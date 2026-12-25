@@ -22,12 +22,13 @@ I build web applications with PHP, Laravel and JavaScript, with a focus on clean
 
 ## Selected work
 
-| Project | Description | Technologies |
-| :--- | :--- | :--- |
-| [Blog des Lauréats](https://github.com/ibrahim-Medkour/blog-des-laureats) | Blog platform | Laravel, MySQL |
-| [Equipment Rental](https://github.com/ibrahim-Medkour/Equipment_Rental) | Construction equipment rental | PHP, MySQL |
-| [Learn MVC PHP](https://github.com/ibrahim-Medkour/learn-MVC-php) | MVC architecture | PHP, OOP |
-| [World Countries Catalog](https://github.com/ibrahim-Medkour/Catalogue-de-pays-du-monde) | Country explorer | JavaScript, Fetch API |
+<table>
+<tr><td width="50%" valign="top"><a href="https://github.com/ibrahim-Medkour/blog-des-laureats"><img src="./assets/project-blog-des-laureats.svg" alt="Blog des Lauréats — Laravel · MySQL · Testing" width="100%"/></a></td><td width="50%" valign="top"><a href="https://github.com/ibrahim-Medkour/Equipment_Rental"><img src="./assets/project-Equipment_Rental.svg" alt="Equipment Rental — PHP · MySQL · Reservations" width="100%"/></a></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/ibrahim-Medkour/learn-MVC-php"><img src="./assets/project-learn-MVC-php.svg" alt="Learn MVC PHP — PHP · OOP · Architecture" width="100%"/></a></td><td width="50%" valign="top"><a href="https://github.com/ibrahim-Medkour/fil_rouge"><img src="./assets/project-fil_rouge.svg" alt="Covoiturage / Fil rouge — Product design · Agile · UML" width="100%"/></a></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/ibrahim-Medkour/Catalogue-de-pays-du-monde"><img src="./assets/project-Catalogue-de-pays-du-monde.svg" alt="World Countries Catalog — JavaScript · Fetch API" width="100%"/></a></td><td width="50%" valign="top"><a href="https://github.com/ibrahim-Medkour/mini-framework"><img src="./assets/project-mini-framework.svg" alt="Mini Framework — PHP · Framework fundamentals" width="100%"/></a></td></tr>
+</table>
+
+[Explore all repositories](https://github.com/ibrahim-Medkour?tab=repositories)
 
 ## Achievements &amp; milestones
 
