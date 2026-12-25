@@ -1,5 +1,5 @@
 <div align="center">
-<img src="./assets/editorial.svg" width="100%" alt="Ibrahim Medkour — Full-stack development"/>
+<img src="./assets/mono.svg" width="100%" alt="Ibrahim Medkour — Full-stack development"/>
 </div>
 
 [LinkedIn](https://www.linkedin.com/in/ibrahim-medkour-8675a0343/) · [Repositories](https://github.com/ibrahim-Medkour?tab=repositories)
@@ -21,6 +21,10 @@ Full-stack development student at **Solicode, Morocco**. I build web application
 
 ## 03 — Technical toolkit
 
+<div align="center">
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,php,laravel,mysql,java,git,github,vscode,figma&amp;theme=dark&amp;perline=7" alt="Technology icons"/>
+</div>
+
 **Frontend** — HTML · CSS · JavaScript · React · Tailwind CSS
 
 **Backend** — PHP · Laravel · MySQL
@@ -28,6 +32,10 @@ Full-stack development student at **Solicode, Morocco**. I build web application
 **Engineering** — Git · MVC · REST · Automated testing
 
 **Exploring** — Java · Algorithms · Data structures
+
+## 04 — GitHub activity
+
+[View my live contributions](https://github.com/ibrahim-Medkour#year-list-container)
 
 ---
 
