@@ -1,10 +1,10 @@
 <div align="center">
   <img src="./assets/banner.svg" width="100%" alt="Ibrahim Medkour — Full-stack developer in training" />
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=21&amp;duration=3200&amp;pause=1100&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Building+modern+web+applications;Laravel+%7C+PHP+%7C+React;Learning+software+engineering" alt="Animated developer headline"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=21&amp;duration=3200&amp;pause=1100&amp;color=e07838&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Building+modern+web+applications;Laravel+%7C+PHP+%7C+React;Learning+software+engineering" alt="Animated developer headline"/>
 
-  <a href="https://www.linkedin.com/in/ibrahim-medkour-8675a0343/"><img src="https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://github.com/ibrahim-Medkour?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Explore_projects-0891B2?style=for-the-badge&logo=github" alt="Repositories"/></a>
+  <a href="https://www.linkedin.com/in/ibrahim-medkour-8675a0343/"><img src="https://img.shields.io/badge/LinkedIn-Connect-c45116?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://github.com/ibrahim-Medkour?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Explore_projects-414141?style=for-the-badge&logo=github" alt="Repositories"/></a>
 </div>
 
 ## 01 / About me
