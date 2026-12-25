@@ -9,7 +9,17 @@ I build web applications with PHP, Laravel and JavaScript, with a focus on clean
 
 ## Technical toolkit
 
-<p align="center"><img src="./assets/technology-stack.svg" width="100%" alt="Frontend: HTML, CSS, JavaScript, React, Tailwind CSS. Backend: PHP, Laravel, MySQL. Tools: Git, GitHub, VS Code, Figma. Learning: Java, algorithms, data structures."/></p>
+<p align="center"><b>Frontend</b></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind&amp;theme=dark" alt="HTML, CSS, JavaScript, React, Tailwind CSS"/></p>
+
+<p align="center"><b>Backend &amp; Database</b></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=php,laravel,mysql&amp;theme=dark" alt="PHP, Laravel, MySQL"/></p>
+
+<p align="center"><b>Development tools</b></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=git,github,vscode,figma&amp;theme=dark" alt="Git, GitHub, VS Code, Figma"/></p>
+
+<p align="center"><b>Currently learning</b></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=java&amp;theme=dark" alt="Java"/><br/><sub>Algorithms &amp; data structures</sub></p>
 
 ## GitHub analytics
 
