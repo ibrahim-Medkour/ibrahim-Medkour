@@ -1,10 +1,10 @@
 <div align="center">
   <img src="./assets/banner.svg" width="100%" alt="Ibrahim Medkour — Full-stack developer in training" />
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=21&amp;duration=3200&amp;pause=1100&amp;color=60A5FA&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Building+modern+web+applications;Laravel+%7C+PHP+%7C+React;Learning+software+engineering" alt="Animated developer headline"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=21&amp;duration=3200&amp;pause=1100&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Building+modern+web+applications;Laravel+%7C+PHP+%7C+React;Learning+software+engineering" alt="Animated developer headline"/>
 
-  <a href="https://www.linkedin.com/in/ibrahim-medkour-8675a0343/"><img src="https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://github.com/ibrahim-Medkour?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Explore_projects-202E43?style=for-the-badge&logo=github" alt="Repositories"/></a>
+  <a href="https://www.linkedin.com/in/ibrahim-medkour-8675a0343/"><img src="https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://github.com/ibrahim-Medkour?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Explore_projects-0891B2?style=for-the-badge&logo=github" alt="Repositories"/></a>
 </div>
 
 ## 01 / About me
@@ -89,15 +89,10 @@ Understand the problem
 ## 05 / GitHub activity
 
 <div align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ibrahim-Medkour&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;rank_icon=github" alt="GitHub statistics"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ibrahim-Medkour&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true" alt="Repository languages"/>
+<img src="./assets/stats.svg" width="100%" alt="GitHub repository statistics as of December 25, 2026"/>
 </div>
 
-<div align="center">
-<img src="https://www.gitskins.com/api/section/heatmap?username=ibrahim-Medkour&amp;theme=github-dark&amp;style=snake" width="100%" alt="Animated contribution graph"/>
-</div>
-
-[Explore my contributions and repositories](https://github.com/ibrahim-Medkour?tab=repositories)
+[View live contribution activity](https://github.com/ibrahim-Medkour#year-list-container) · [Explore my contributions and repositories](https://github.com/ibrahim-Medkour?tab=repositories)
 
 ---
 
