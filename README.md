@@ -22,11 +22,20 @@ I build web applications with PHP, Laravel and JavaScript, with a focus on clean
 
 ## Selected work
 
-<table>
-<tr><td width="50%" valign="top"><a href="https://github.com/ibrahim-Medkour/blog-des-laureats"><img src="./assets/project-blog-des-laureats.svg" alt="Blog des Lauréats — Laravel · MySQL · Testing" width="100%"/></a></td><td width="50%" valign="top"><a href="https://github.com/ibrahim-Medkour/Equipment_Rental"><img src="./assets/project-Equipment_Rental.svg" alt="Equipment Rental — PHP · MySQL · Reservations" width="100%"/></a></td></tr>
-<tr><td width="50%" valign="top"><a href="https://github.com/ibrahim-Medkour/learn-MVC-php"><img src="./assets/project-learn-MVC-php.svg" alt="Learn MVC PHP — PHP · OOP · Architecture" width="100%"/></a></td><td width="50%" valign="top"><a href="https://github.com/ibrahim-Medkour/fil_rouge"><img src="./assets/project-fil_rouge.svg" alt="Covoiturage / Fil rouge — Product design · Agile · UML" width="100%"/></a></td></tr>
-<tr><td width="50%" valign="top"><a href="https://github.com/ibrahim-Medkour/Catalogue-de-pays-du-monde"><img src="./assets/project-Catalogue-de-pays-du-monde.svg" alt="World Countries Catalog — JavaScript · Fetch API" width="100%"/></a></td><td width="50%" valign="top"><a href="https://github.com/ibrahim-Medkour/mini-framework"><img src="./assets/project-mini-framework.svg" alt="Mini Framework — PHP · Framework fundamentals" width="100%"/></a></td></tr>
-</table>
+<p align="center">
+  <a href="https://github.com/ibrahim-Medkour/blog-des-laureats"><img src="./assets/project-blog-des-laureats.svg" width="48%" alt="Blog des Lauréats"/></a>
+  <a href="https://github.com/ibrahim-Medkour/Equipment_Rental"><img src="./assets/project-Equipment_Rental.svg" width="48%" alt="Equipment Rental"/></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ibrahim-Medkour/learn-MVC-php"><img src="./assets/project-learn-MVC-php.svg" width="48%" alt="Learn MVC PHP"/></a>
+  <a href="https://github.com/ibrahim-Medkour/fil_rouge"><img src="./assets/project-fil_rouge.svg" width="48%" alt="Covoiturage"/></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ibrahim-Medkour/Catalogue-de-pays-du-monde"><img src="./assets/project-Catalogue-de-pays-du-monde.svg" width="48%" alt="World Countries Catalog"/></a>
+  <a href="https://github.com/ibrahim-Medkour/mini-framework"><img src="./assets/project-mini-framework.svg" width="48%" alt="Mini Framework"/></a>
+</p>
 
 [Explore all repositories](https://github.com/ibrahim-Medkour?tab=repositories)
 
