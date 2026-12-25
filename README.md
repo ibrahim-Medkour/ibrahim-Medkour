@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Ibrahim Medkour — Full-stack developer in training" />
+  <img src="./assets/banner-classic.svg" width="100%" alt="Ibrahim Medkour — Full-stack developer in training" />
 
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=21&amp;duration=3200&amp;pause=1100&amp;color=e07838&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Building+modern+web+applications;Laravel+%7C+PHP+%7C+React;Learning+software+engineering" alt="Animated developer headline"/>
 
@@ -83,13 +83,13 @@ Understand the problem
 ```
 
 <div align="center">
-<img src="./assets/workflow.svg" width="100%" alt="Animated software development pipeline"/>
+<img src="./assets/workflow-classic.svg" width="100%" alt="Animated software development pipeline"/>
 </div>
 
 ## 05 / GitHub activity
 
 <div align="center">
-<img src="./assets/stats.svg" width="100%" alt="GitHub repository statistics as of December 25, 2026"/>
+<img src="./assets/stats-classic.svg" width="100%" alt="GitHub repository statistics as of December 25, 2026"/>
 </div>
 
 [View live contribution activity](https://github.com/ibrahim-Medkour#year-list-container) · [Explore my contributions and repositories](https://github.com/ibrahim-Medkour?tab=repositories)
