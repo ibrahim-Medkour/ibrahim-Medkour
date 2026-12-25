@@ -16,15 +16,9 @@ I build web applications with PHP, Laravel and JavaScript, with a focus on clean
 
 ## GitHub analytics
 
-<p align="center"><img src="https://github-readme-stats.vercel.app/api?username=ibrahim-Medkour&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=39d353&amp;text_color=c9d1d9&amp;icon_color=39d353" width="49%" alt="GitHub statistics"/> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ibrahim-Medkour&amp;layout=compact&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=39d353&amp;text_color=c9d1d9" width="49%" alt="Repository language distribution"/></p>
+<p align="center"><img src="./assets/verified-analytics.svg" width="100%" alt="Verified repository statistics and language distribution"/></p>
 
-<p align="center"><img src="https://streak-stats.demolab.com?user=ibrahim-Medkour&amp;theme=github-dark&amp;hide_border=true&amp;ring=39D353&amp;fire=39D353&amp;currStreakLabel=39D353" alt="Contribution streak"/></p>
-
-| Public repositories | Non-empty repositories | Featured projects |
-| :---: | :---: | :---: |
-| **46** | **40** | **4** |
-
-<sub>Repository snapshot: 25 December 2026. Language distribution measures repository code, not hours worked.</sub>
+[View live contribution calendar](https://github.com/ibrahim-Medkour#year-list-container)
 
 ## Selected work
 
