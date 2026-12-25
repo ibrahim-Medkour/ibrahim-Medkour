@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Ibrahim Medkour — Full-stack developer in training" />
+  <img src="./assets/tangier-universe.svg" width="100%" alt="Ibrahim Medkour — Full-stack developer in training" />
 
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=21&amp;duration=3200&amp;pause=1100&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Building+modern+web+applications;Laravel+%7C+PHP+%7C+React;Learning+software+engineering" alt="Animated developer headline"/>
 
@@ -7,7 +7,7 @@
   <a href="https://github.com/ibrahim-Medkour?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Explore_projects-0891B2?style=for-the-badge&logo=github" alt="Repositories"/></a>
 </div>
 
-## 01 / About me
+## 01 / The developer behind the screen
 
 I'm a full-stack development student at **Solicode**, focused on building useful web applications and understanding the engineering behind them.
 
@@ -17,7 +17,7 @@ My current focus is **Laravel, PHP, relational databases and software architectu
 - Practicing automated testing, Git workflows and Agile development.
 - Learning Java, algorithms and data structures.
 
-## 02 / Technology stack
+## 02 / My toolkit
 
 | Area | Technologies |
 | :--- | :--- |
@@ -27,7 +27,7 @@ My current focus is **Laravel, PHP, relational databases and software architectu
 | Tools | ![Tools](https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark) |
 | Currently learning | ![Java](https://skillicons.dev/icons?i=java&theme=dark) |
 
-## 03 / Selected projects
+## 03 / Worlds I have built
 
 <table>
 <tr>
@@ -72,7 +72,7 @@ An interactive country catalog built around JavaScript and API consumption.
 </tr>
 </table>
 
-## 04 / Development workflow
+## 04 / From idea to code
 
 ```text
 Understand the problem
@@ -86,7 +86,7 @@ Understand the problem
 <img src="./assets/workflow.svg" width="100%" alt="Animated software development pipeline"/>
 </div>
 
-## 05 / GitHub activity
+## 05 / Journey in numbers
 
 <div align="center">
 <img src="./assets/stats.svg" width="100%" alt="GitHub repository statistics as of December 25, 2026"/>
