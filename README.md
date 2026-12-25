@@ -22,12 +22,12 @@ I build web applications with PHP, Laravel and JavaScript, with a focus on clean
 
 ## Selected work
 
-| Project | Focus |
-| --- | --- |
-| [Blog des Lauréats](https://github.com/ibrahim-Medkour/blog-des-laureats) | Laravel · MySQL · Testing |
-| [Equipment Rental](https://github.com/ibrahim-Medkour/Equipment_Rental) | Reservation workflows · Database |
-| [Learn MVC PHP](https://github.com/ibrahim-Medkour/learn-MVC-php) | PHP · OOP · MVC |
-| [World Countries Catalog](https://github.com/ibrahim-Medkour/Catalogue-de-pays-du-monde) | JavaScript · REST API |
+| Project | Description | Technologies |
+| :--- | :--- | :--- |
+| [Blog des Lauréats](https://github.com/ibrahim-Medkour/blog-des-laureats) | Blog platform | Laravel, MySQL |
+| [Equipment Rental](https://github.com/ibrahim-Medkour/Equipment_Rental) | Construction equipment rental | PHP, MySQL |
+| [Learn MVC PHP](https://github.com/ibrahim-Medkour/learn-MVC-php) | MVC architecture | PHP, OOP |
+| [World Countries Catalog](https://github.com/ibrahim-Medkour/Catalogue-de-pays-du-monde) | Country explorer | JavaScript, Fetch API |
 
 ## Achievements &amp; milestones
 
