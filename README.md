@@ -1,23 +1,11 @@
-<p align="center"><img src="./assets/matcha-profile-hero.svg" width="100%" alt="Ibrahim Medkour — Developer portfolio"/></p>
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;color=B9CE71&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Design.+Develop.+Test.+Improve." alt="Design, develop, test, improve"/></p>
-<p align="center"><a href="https://www.linkedin.com/in/ibrahim-medkour-8675a0343/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a> <a href="https://github.com/ibrahim-Medkour?tab=repositories"><img src="https://img.shields.io/badge/Projects-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Projects"/></a></p>
-
-## About me
-
-💻 I build web applications with **PHP, Laravel and JavaScript**, with a focus on clean architecture, relational databases and automated testing.
-
-🌱 Currently exploring **Java and computer science fundamentals**.
-
-<img src="https://img.shields.io/badge/Clean%20architecture-252B1B?style=flat-square&amp;logoColor=B9CE71" alt="Clean architecture"/> <img src="https://img.shields.io/badge/Relational%20databases-566536?style=flat-square" alt="Relational databases"/> <img src="https://img.shields.io/badge/Automated%20testing-252B1B?style=flat-square" alt="Automated testing"/>
-
-## Professional experience
-
-<p align="center"><img src="./assets/matcha-developer-journey.svg" width="100%" alt="Devti Technologie web development internship: React, PHP OOP and API integration. Solicode digital development training: full-stack development, Agile, UML and automated testing."/></p>
-
-## Technical toolkit
-
-<p align="center"><img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,php,laravel,mysql,git,github,vscode,figma,java&amp;theme=dark&amp;perline=13" alt="HTML, CSS, JavaScript, React, Tailwind CSS, PHP, Laravel, MySQL, Git, GitHub, VS Code, Figma, Java" width="100%"/></p>
-
+<!-- Compact Matcha profile; previous assets remain available. -->
+<p align="center"><img src="./assets/matcha-compact-hero.svg" width="100%" alt="Ibrahim Medkour — Full-stack developer in training. Design. Develop. Test. Improve."/>
+<a href="https://www.linkedin.com/in/ibrahim-medkour-8675a0343/"><img src="./assets/matcha-compact-linkedin.svg" width="48%" alt="LinkedIn"/></a>
+<a href="https://github.com/ibrahim-Medkour?tab=repositories"><img src="./assets/matcha-compact-projects.svg" width="48%" alt="Projects on GitHub"/></a></p>
+<p align="center"><img src="./assets/matcha-compact-about.svg" width="100%" alt="About me: I build web applications with PHP, Laravel and JavaScript, focusing on clean architecture, relational databases and automated testing. Currently exploring Java and computer science fundamentals."/>
+<img src="./assets/matcha-compact-journey.svg" width="100%" alt="Professional experience: Devti Technologie web development internship — React, PHP OOP and API integration. Solicode digital development training — full-stack development, Agile, UML and automated testing."/>
+<img src="./assets/matcha-compact-toolkit.svg" width="100%" alt="Technical toolkit"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,php,laravel,mysql,git,github,vscode,figma,java&amp;theme=dark&amp;perline=13" width="100%" alt="HTML, CSS, JavaScript, React, Tailwind CSS, PHP, Laravel, MySQL, Git, GitHub, VS Code, Figma, Java"/></p>
 
 ## Engineering practices
 
