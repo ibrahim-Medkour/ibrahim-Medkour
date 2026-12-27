@@ -45,15 +45,15 @@
 
 ## Achievements &amp; milestones
 
-🏗️ **Project development** — Built a construction equipment rental platform with reservation management.
+🏗️ <img src="https://img.shields.io/badge/Project%20development-566536?style=flat-square" alt="Project development"/> — Built a construction equipment rental platform with reservation management.
 
-🏛️ **Software architecture** — Implemented a layered PHP MVC architecture using OOP.
+🏛️ <img src="https://img.shields.io/badge/Software%20architecture-566536?style=flat-square" alt="Software architecture"/> — Implemented a layered PHP MVC architecture using OOP.
 
-🧪 **Software quality** — Practiced automated testing with Laravel, PHPUnit and Pest.
+🧪 <img src="https://img.shields.io/badge/Software%20quality-566536?style=flat-square" alt="Software quality"/> — Practiced automated testing with Laravel, PHPUnit and Pest.
 
-🚀 **Agile development** — Worked on iterative projects using Scrum, Git and GitHub.
+🚀 <img src="https://img.shields.io/badge/Agile%20development-566536?style=flat-square" alt="Agile development"/> — Worked on iterative projects using Scrum, Git and GitHub.
 
-🎓 **Continuous learning** — Developing skills in full-stack development, Java and computer science fundamentals.
+🎓 <img src="https://img.shields.io/badge/Continuous%20learning-566536?style=flat-square" alt="Continuous learning"/> — Developing skills in full-stack development, Java and computer science fundamentals.
 
 [View GitHub achievements and contributions](https://github.com/ibrahim-Medkour)
 
