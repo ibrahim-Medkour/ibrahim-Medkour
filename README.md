@@ -35,13 +35,13 @@
   <a href="https://github.com/ibrahim-Medkour/fil_rouge"><img src="./assets/dark-matcha-project-polished-carpool.svg" width="48%" alt="Covoiturage — intercity ride-sharing product design in Morocco"/></a>
 </p>
 
-[Explore all repositories](https://github.com/ibrahim-Medkour?tab=repositories)
+<p align="left"><a href="https://github.com/ibrahim-Medkour?tab=repositories"><img src="https://img.shields.io/badge/Explore%20all%20repositories-566536?style=for-the-badge&amp;logo=github&amp;logoColor=F1E5C9" alt="Explore all repositories"/></a></p>
 
 ## GitHub analytics
 
 <p align="center"><img src="./assets/dark-matcha-verified-analytics.svg" width="100%" alt="Verified repository statistics and language distribution"/></p>
 
-[View live contribution calendar](https://github.com/ibrahim-Medkour#year-list-container)
+<p align="left"><a href="https://github.com/ibrahim-Medkour#year-list-container"><img src="https://img.shields.io/badge/View%20contribution%20calendar-566536?style=for-the-badge&amp;logo=github&amp;logoColor=F1E5C9" alt="View live contribution calendar"/></a></p>
 
 ## Achievements &amp; milestones
 
@@ -55,7 +55,7 @@
 
 🎓 <img src="https://img.shields.io/badge/Continuous%20learning-566536?style=flat-square" alt="Continuous learning"/> — Developing skills in full-stack development, Java and computer science fundamentals.
 
-[View GitHub achievements and contributions](https://github.com/ibrahim-Medkour)
+<p align="left"><a href="https://github.com/ibrahim-Medkour"><img src="https://img.shields.io/badge/View%20GitHub%20achievements-566536?style=for-the-badge&amp;logo=github&amp;logoColor=F1E5C9" alt="View GitHub achievements and contributions"/></a></p>
 
 
 ## Current focus
