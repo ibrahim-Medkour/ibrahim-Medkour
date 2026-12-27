@@ -12,27 +12,27 @@
 
 ## Professional experience
 
-**Devti Technologie — Web development internship**  
-React, PHP object-oriented programming and API integration.
-
-**Solicode — Digital development training**  
-Full-stack web development, Agile project work, UML and automated testing.
+<p align="center"><img src="./assets/developer-journey.svg" width="100%" alt="Devti Technologie web development internship: React, PHP OOP and API integration. Solicode digital development training: full-stack development, Agile, UML and automated testing."/></p>
 
 ## Technical toolkit
 
 <p align="center"><img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,php,laravel,mysql,git,github,vscode,figma,java&amp;theme=dark&amp;perline=13" alt="HTML, CSS, JavaScript, React, Tailwind CSS, PHP, Laravel, MySQL, Git, GitHub, VS Code, Figma, Java" width="100%"/></p>
 
 
+## Engineering practices
+
+<p align="center"><img src="./assets/engineering-practices.svg" width="100%" alt="Software architecture: MVC, OOP and service layers. Software testing: PHPUnit, Pest, unit and feature tests. Database design: MySQL, UML and data modeling. Development workflow: Git, Scrum and Agile."/></p>
+
 ## Featured projects
 
 <p align="center">
-  <a href="https://github.com/ibrahim-Medkour/blog-des-laureats"><img src="./assets/project-blog-des-laureats.svg" width="48%" alt="Blog des Lauréats"/></a>
-  <a href="https://github.com/ibrahim-Medkour/Equipment_Rental"><img src="./assets/project-Equipment_Rental.svg" width="48%" alt="Equipment Rental"/></a>
+  <a href="https://github.com/ibrahim-Medkour/blog-des-laureats"><img src="./assets/project-polished-blog.svg" width="48%" alt="Blog des Lauréats — alumni articles and practical advice, Laravel, MySQL and testing"/></a>
+  <a href="https://github.com/ibrahim-Medkour/Equipment_Rental"><img src="./assets/project-polished-rental.svg" width="48%" alt="Equipment Rental — construction equipment catalog and reservations"/></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/ibrahim-Medkour/learn-MVC-php"><img src="./assets/project-learn-MVC-php.svg" width="48%" alt="Learn MVC PHP"/></a>
-  <a href="https://github.com/ibrahim-Medkour/fil_rouge"><img src="./assets/project-fil_rouge.svg" width="48%" alt="Covoiturage"/></a>
+  <a href="https://github.com/ibrahim-Medkour/learn-MVC-php"><img src="./assets/project-polished-mvc.svg" width="48%" alt="Learn MVC PHP — movie genre management with PHP OOP, PDO and MySQL"/></a>
+  <a href="https://github.com/ibrahim-Medkour/fil_rouge"><img src="./assets/project-polished-carpool.svg" width="48%" alt="Covoiturage — intercity ride-sharing product design in Morocco"/></a>
 </p>
 
 [Explore all repositories](https://github.com/ibrahim-Medkour?tab=repositories)
