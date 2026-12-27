@@ -4,7 +4,7 @@
 
 ## About me
 
-I build web applications with PHP, Laravel and JavaScript, with a focus on clean architecture, relational databases and automated testing. Currently exploring Java and computer science fundamentals.
+<p align="center"><img src="./assets/about-profile.svg" width="100%" alt="I build web applications with PHP, Laravel and JavaScript, with a focus on clean architecture, relational databases and automated testing. Currently exploring Java and computer science fundamentals."/></p>
 
 ## Professional experience
 
