@@ -45,10 +45,15 @@
 
 ## Achievements &amp; milestones
 
-- Built a construction equipment rental project.
-- Implemented layered PHP MVC architecture.
-- Practiced Laravel feature and unit testing.
-- Completed iterative project work using Git and Agile methods.
+🏗️ **Project development** — Built a construction equipment rental platform with reservation management.
+
+🏛️ **Software architecture** — Implemented a layered PHP MVC architecture using OOP.
+
+🧪 **Software quality** — Practiced automated testing with Laravel, PHPUnit and Pest.
+
+🚀 **Agile development** — Worked on iterative projects using Scrum, Git and GitHub.
+
+🎓 **Continuous learning** — Developing skills in full-stack development, Java and computer science fundamentals.
 
 [View GitHub achievements and contributions](https://github.com/ibrahim-Medkour)
 
