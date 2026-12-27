@@ -65,7 +65,7 @@
 ## Let's connect
 
 <p align="center">
-<a href="https://www.linkedin.com/in/ibrahim-medkour-8675a0343/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a> <a href="https://github.com/ibrahim-Medkour/portfolio"><img src="https://img.shields.io/badge/Portfolio-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portfolio repository"/></a> <a href="https://github.com/ibrahim-Medkour?tab=repositories"><img src="https://img.shields.io/badge/Repositories-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="All repositories"/></a>
+<a href="https://www.linkedin.com/in/ibrahim-medkour-8675a0343/"><img src="./assets/matcha-outline-social-linkedin.svg" width="126" alt="LinkedIn"/></a> <a href="https://github.com/ibrahim-Medkour/portfolio"><img src="./assets/matcha-outline-social-portfolio.svg" width="126" alt="Portfolio repository"/></a> <a href="https://github.com/ibrahim-Medkour?tab=repositories"><img src="./assets/matcha-outline-social-repositories.svg" width="154" alt="All repositories"/></a>
 </p>
 
 ---
