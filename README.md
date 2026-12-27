@@ -4,7 +4,11 @@
 
 ## About me
 
-<p align="center"><img src="./assets/about-profile.svg" width="100%" alt="I build web applications with PHP, Laravel and JavaScript, with a focus on clean architecture, relational databases and automated testing. Currently exploring Java and computer science fundamentals."/></p>
+💻 I build web applications with **PHP, Laravel and JavaScript**, with a focus on clean architecture, relational databases and automated testing.
+
+🌱 Currently exploring **Java and computer science fundamentals**.
+
+<img src="https://img.shields.io/badge/Clean%20architecture-161b22?style=flat-square&amp;logoColor=39d353" alt="Clean architecture"/> <img src="https://img.shields.io/badge/Relational%20databases-238636?style=flat-square" alt="Relational databases"/> <img src="https://img.shields.io/badge/Automated%20testing-161b22?style=flat-square" alt="Automated testing"/>
 
 ## Professional experience
 
