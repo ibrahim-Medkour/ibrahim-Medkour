@@ -20,17 +20,8 @@ Full-stack web development, Agile project work, UML and automated testing.
 
 ## Technical toolkit
 
-<p align="center"><b>Frontend</b></p>
-<p align="center"><img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind&amp;theme=dark" alt="HTML, CSS, JavaScript, React, Tailwind CSS"/></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,php,laravel,mysql,git,github,vscode,figma,java&amp;theme=dark&amp;perline=13" alt="HTML, CSS, JavaScript, React, Tailwind CSS, PHP, Laravel, MySQL, Git, GitHub, VS Code, Figma, Java" width="100%"/></p>
 
-<p align="center"><b>Backend &amp; Database</b></p>
-<p align="center"><img src="https://skillicons.dev/icons?i=php,laravel,mysql&amp;theme=dark" alt="PHP, Laravel, MySQL"/></p>
-
-<p align="center"><b>Development tools</b></p>
-<p align="center"><img src="https://skillicons.dev/icons?i=git,github,vscode,figma&amp;theme=dark" alt="Git, GitHub, VS Code, Figma"/></p>
-
-<p align="center"><b>Currently learning</b></p>
-<p align="center"><img src="https://skillicons.dev/icons?i=java&amp;theme=dark" alt="Java"/><br/><sub>Algorithms &amp; data structures</sub></p>
 
 ## Featured projects
 
