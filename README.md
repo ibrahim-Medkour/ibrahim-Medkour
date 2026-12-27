@@ -1,14 +1,14 @@
 <p align="center"><img src="./assets/profile-hero.svg" width="100%" alt="Ibrahim Medkour — Developer portfolio"/></p>
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;color=997844&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Design.+Develop.+Test.+Improve." alt="Design, develop, test, improve"/></p>
-<p align="center"><a href="https://www.linkedin.com/in/ibrahim-medkour-8675a0343/"><img src="https://img.shields.io/badge/LinkedIn-242424?style=for-the-badge&amp;logo=linkedin&amp;logoColor=C9AB78" alt="LinkedIn"/></a> <a href="https://github.com/ibrahim-Medkour?tab=repositories"><img src="https://img.shields.io/badge/Projects-242424?style=for-the-badge&amp;logo=github&amp;logoColor=C9AB78" alt="Projects"/></a></p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;color=39D353&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Design.+Develop.+Test.+Improve." alt="Design, develop, test, improve"/></p>
+<p align="center"><a href="https://www.linkedin.com/in/ibrahim-medkour-8675a0343/"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&amp;logo=linkedin&amp;logoColor=39D353" alt="LinkedIn"/></a> <a href="https://github.com/ibrahim-Medkour?tab=repositories"><img src="https://img.shields.io/badge/Projects-161b22?style=for-the-badge&amp;logo=github&amp;logoColor=39D353" alt="Projects"/></a></p>
 
 ## About me
 
 💻 I build web applications with **PHP, Laravel and JavaScript**, with a focus on clean architecture, relational databases and automated testing.
 
-✨ Currently exploring **Java and computer science fundamentals**.
+🌱 Currently exploring **Java and computer science fundamentals**.
 
-<img src="https://img.shields.io/badge/Clean%20architecture-242424?style=flat-square&amp;logoColor=C9AB78" alt="Clean architecture"/> <img src="https://img.shields.io/badge/Relational%20databases-6B5530?style=flat-square" alt="Relational databases"/> <img src="https://img.shields.io/badge/Automated%20testing-242424?style=flat-square" alt="Automated testing"/>
+<img src="https://img.shields.io/badge/Clean%20architecture-161b22?style=flat-square&amp;logoColor=39d353" alt="Clean architecture"/> <img src="https://img.shields.io/badge/Relational%20databases-238636?style=flat-square" alt="Relational databases"/> <img src="https://img.shields.io/badge/Automated%20testing-161b22?style=flat-square" alt="Automated testing"/>
 
 ## Professional experience
 
