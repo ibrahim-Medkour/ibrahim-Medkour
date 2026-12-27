@@ -1,14 +1,12 @@
-<p align="center"><img src="./assets/dark-matcha-profile-hero.svg" width="100%" alt="Ibrahim Medkour — Developer portfolio"/></p>
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;color=B9CE71&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Design.+Develop.+Test.+Improve." alt="Design, develop, test, improve"/></p>
-<p align="center"><a href="https://www.linkedin.com/in/ibrahim-medkour-8675a0343/"><img src="./assets/matcha-minimal-arrow-linkedin.svg" width="113" alt="LinkedIn"/></a> <a href="https://github.com/ibrahim-Medkour?tab=repositories"><img src="./assets/matcha-minimal-arrow-github.svg" width="113" alt="Projects"/></a></p>
+<p align="center"><img src="./assets/dark-matcha-profile-hero.svg" width="100%" alt="Ibrahim Medkour — Developer portfolio"/><br/><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;height=31&amp;color=B9CE71&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Design.+Develop.+Test.+Improve." alt="Design, develop, test, improve"/><br/><a href="https://www.linkedin.com/in/ibrahim-medkour-8675a0343/"><img src="./assets/matcha-minimal-arrow-linkedin.svg" width="113" alt="LinkedIn"/></a> <a href="https://github.com/ibrahim-Medkour/portfolio"><img src="./assets/matcha-minimal-arrow-portfolio.svg" width="121" alt="Portfolio"/></a></p>
 
 ## About me
 
-💻 I build web applications with **PHP, Laravel and JavaScript**, with a focus on clean architecture, relational databases and automated testing.
+👨‍💻 I'm a software development student at Solicode, passionate about building reliable and maintainable web applications.
 
-🌱 Currently exploring **Java and computer science fundamentals**.
+🎯 My goal is to grow into a skilled software engineer by combining practical experience with strong computer science fundamentals.
 
-<img src="https://img.shields.io/badge/Clean%20architecture-252B1B?style=flat-square&amp;logoColor=B9CE71" alt="Clean architecture"/> <img src="https://img.shields.io/badge/Relational%20databases-566536?style=flat-square" alt="Relational databases"/> <img src="https://img.shields.io/badge/Automated%20testing-252B1B?style=flat-square" alt="Automated testing"/>
+📍 Tangier, Morocco
 
 ## Professional experience
 
@@ -18,10 +16,6 @@
 
 <p align="center"><img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,php,laravel,mysql,git,github,vscode,figma,java&amp;theme=dark&amp;perline=13" alt="HTML, CSS, JavaScript, React, Tailwind CSS, PHP, Laravel, MySQL, Git, GitHub, VS Code, Figma, Java" width="100%"/></p>
 
-
-## Engineering practices
-
-<p align="center"><img src="./assets/dark-matcha-engineering-practices.svg" width="100%" alt="Software architecture: MVC, OOP and service layers. Software testing: PHPUnit, Pest, unit and feature tests. Database design: MySQL, UML and data modeling. Development workflow: Git, Scrum and Agile."/></p>
 
 ## Featured projects
 
@@ -37,6 +31,10 @@
 
 <p align="left"><a href="https://github.com/ibrahim-Medkour?tab=repositories"><img src="./assets/matcha-outline-repositories.svg" width="294" alt="Explore all repositories"/></a></p>
 
+## Engineering practices
+
+<p align="center"><img src="./assets/dark-matcha-engineering-practices.svg" width="100%" alt="Software architecture: MVC, OOP and service layers. Software testing: PHPUnit, Pest, unit and feature tests. Database design: MySQL, UML and data modeling. Development workflow: Git, Scrum and Agile."/></p>
+
 ## GitHub analytics
 
 <p align="center"><img src="./assets/dark-matcha-verified-analytics.svg" width="100%" alt="Verified repository statistics and language distribution"/></p>
@@ -45,18 +43,11 @@
 
 ## Achievements &amp; milestones
 
-🏗️ <img src="https://img.shields.io/badge/Project%20development-566536?style=flat-square" alt="Project development"/> — Built a construction equipment rental platform with reservation management.
+🏗️ <img src="https://img.shields.io/badge/Project%20delivery-566536?style=flat-square" alt="Project delivery"/> — Built a reservation management workflow for construction equipment.
 
-🏛️ <img src="https://img.shields.io/badge/Software%20architecture-566536?style=flat-square" alt="Software architecture"/> — Implemented a layered PHP MVC architecture using OOP.
+🧪 <img src="https://img.shields.io/badge/Testing%20milestones-566536?style=flat-square" alt="Testing milestones"/> — Wrote unit and feature tests for Laravel routes and services.
 
-🧪 <img src="https://img.shields.io/badge/Software%20quality-566536?style=flat-square" alt="Software quality"/> — Practiced automated testing with Laravel, PHPUnit and Pest.
-
-🚀 <img src="https://img.shields.io/badge/Agile%20development-566536?style=flat-square" alt="Agile development"/> — Worked on iterative projects using Scrum, Git and GitHub.
-
-🎓 <img src="https://img.shields.io/badge/Continuous%20learning-566536?style=flat-square" alt="Continuous learning"/> — Developing skills in full-stack development, Java and computer science fundamentals.
-
-<p align="left"><a href="https://github.com/ibrahim-Medkour"><img src="./assets/matcha-outline-achievements.svg" width="294" alt="View GitHub achievements and contributions"/></a></p>
-
+📋 <img src="https://img.shields.io/badge/Project%20documentation-566536?style=flat-square" alt="Project documentation"/> — Practiced documenting product requirements, UML diagrams and sprint deliverables.
 
 ## Current focus
 
@@ -65,7 +56,7 @@
 ## Let's connect
 
 <p align="center">
-<a href="https://www.linkedin.com/in/ibrahim-medkour-8675a0343/"><img src="./assets/matcha-outline-social-linkedin.svg" width="126" alt="LinkedIn"/></a> <a href="https://github.com/ibrahim-Medkour/portfolio"><img src="./assets/matcha-outline-social-portfolio.svg" width="126" alt="Portfolio repository"/></a> <a href="https://github.com/ibrahim-Medkour?tab=repositories"><img src="./assets/matcha-outline-social-repositories.svg" width="154" alt="All repositories"/></a>
+<a href="https://www.linkedin.com/in/ibrahim-medkour-8675a0343/"><img src="./assets/matcha-outline-social-linkedin.svg" width="126" alt="LinkedIn"/></a>
 </p>
 
 ---
