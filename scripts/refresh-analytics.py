@@ -30,5 +30,5 @@ for i,(lang,n) in enumerate(top):
     pct=n/total*100
     s.append(f'<text x="28" y="{y+14}" fill="#c9d1d9" font-size="15">{html.escape(lang)}</text><rect x="200" y="{y}" width="580" height="14" rx="7" fill="#21262d"/><rect x="200" y="{y}" width="{580*pct/100:.2f}" height="14" rx="7" fill="#39d353"/><text x="865" y="{y+14}" text-anchor="end" fill="#f0f6fc" font-size="15">{pct:.1f}%</text>')
 s.append(f'<text x="28" y="{h-14}" fill="#8b949e" font-size="12">Public non-fork code bytes, not time spent · Updated {date.today()}</text></g></svg>')
-out=Path("assets/verified-analytics.svg")
+out=Path("assets/green-verified-analytics.svg")
 out.write_text("".join(s),encoding="utf-8")
